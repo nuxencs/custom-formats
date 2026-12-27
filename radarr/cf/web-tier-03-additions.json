@@ -7,15 +7,6 @@
   "includeCustomFormatWhenRenaming": false,
   "specifications": [
     {
-      "name": "CHORTLE",
-      "implementation": "ReleaseGroupSpecification",
-      "negate": false,
-      "required": false,
-      "fields": {
-        "value": "^(CHORTLE)$"
-      }
-    },
-    {
       "name": "Draken02",
       "implementation": "ReleaseGroupSpecification",
       "negate": false,
